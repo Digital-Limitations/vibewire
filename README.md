@@ -5,7 +5,7 @@
   <strong><em>Vibe coded. Vibe driven. Always free.</em></strong>
 </p>
 <p align="center">
-  <a href="https://ko-fi.com/vibewire">
+  <a href="https://ko-fi.com/digitallimitations">
     <img src="https://img.shields.io/badge/Support_Vibe_Wire-Ko--fi-8054C8?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Support Vibe Wire on Ko-fi">
   </a>
   <br>
@@ -16,13 +16,12 @@
   Free to download and use. Built with Avalonia and LibVLC.
 </p>
 <p align="center">
-  <a href="https://github.com/oofitsnathaniel/vibewire/releases/download/v1.7.0/VibeWire-1.7.0-windows-x64-setup.exe"><strong>Download Vibe Wire 1.7.0 for Windows x64 (.exe)</strong></a><br>
-  <a href="https://github.com/oofitsnathaniel/vibewire/releases/download/v1.7.0/VibeWire-1.7.0-windows-x64-offline-setup.exe">Download the offline installer</a><br>
-  <a href="https://github.com/oofitsnathaniel/vibewire/releases/latest">Latest release</a> ·
-  <a href="https://oofitsnathaniel.github.io/vibewire-website/">Website</a> ·
+  <a href="https://github.com/Digital-Limitations/vibewire/releases/latest"><strong>Download Vibe Wire for Windows x64</strong></a><br>
+  <a href="https://github.com/Digital-Limitations">Digital Limitations</a> ·
+  <a href="https://digital-limitations.github.io/vibewire-website/">Website</a> ·
   <a href="#screenshots">Screenshots</a> ·
   <a href="#privacy-and-security">Privacy &amp; security</a> ·
-  <a href="https://github.com/oofitsnathaniel/vibewire/issues">Get help</a>
+  <a href="https://github.com/Digital-Limitations/vibewire/issues">Get help</a>
 </p>
 
 ## What you can do
@@ -41,10 +40,10 @@ Choose from **Dark**, **Light**, **Halloween**, and **Christmas** themes under *
 
 ![Vibe Wire 1.7.0 Setup showing the free edition and component choices](screenshots/installer-components-1.7.0.jpg)
 
-1. [Download the Windows x64 installer](https://github.com/oofitsnathaniel/vibewire/releases/download/v1.7.0/VibeWire-1.7.0-windows-x64-setup.exe). Choose **Complete** for all features, **Lite** for Downloads, Media Converter, Library, and Player, or **Modular** to pick individual features. All three choices are free. Setup downloads the selected components. Use the offline installer to install without a network connection. Use the `-windows-x64-setup.exe` file from [GitHub Releases](https://github.com/oofitsnathaniel/vibewire/releases).
+1. [Download the Windows x64 installer](https://github.com/Digital-Limitations/vibewire/releases/latest). Choose **Complete** for all features, **Lite** for Downloads, Media Converter, Library, and Player, or **Modular** to pick individual features. All three choices are free. Setup downloads the selected components. Choose the Online Setup executable listed on the latest release page. If a saved installer cannot retrieve components after the repository move, download a fresh copy.
 2. Run the installer and open Vibe Wire. The Windows package includes its .NET runtime and playback libraries. It targets Windows x64, with an installer minimum of Windows 10 build 17763.
 3. Open **Settings → Integrations** to set up tools such as **yt-dlp**, **FFmpeg**, and **FFprobe** for downloads, conversion, and other tool-assisted tasks.
-4. Open **Settings → Updates → Check for updates** for new releases. **Stable** is the default public feed. Invited testers can select **Private Beta** with a GitHub token from their own account.
+4. Open **Settings → Updates → Check for updates** for new releases. **Stable** is the default public feed.
 
 The installer currently lacks a Windows Authenticode signature. In-app updates verify signed release metadata and check the installer against it. See [release file details](RELEASING.md#release-files) for manual verification.
 
@@ -102,7 +101,7 @@ Vibe Wire is free to download and use. This repository distributes the Windows i
 
 ## Help and releases
 
-- [Report a bug or ask for help](https://github.com/oofitsnathaniel/vibewire/issues). Include the app version and steps to reproduce. GitHub issues are public, so leave out access tokens, private paths, and personal details.
-- [Browse release notes and installers](https://github.com/oofitsnathaniel/vibewire/releases).
+- [Report a bug or ask for help](https://github.com/Digital-Limitations/vibewire/issues). Include the app version and steps to reproduce. GitHub issues are public, so leave out access tokens, private paths, and personal details.
+- [Browse release notes and installers](https://github.com/Digital-Limitations/vibewire/releases).
 - [Understand checksums, signed manifests, and versioning](RELEASING.md).
 
