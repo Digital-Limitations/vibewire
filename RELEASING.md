@@ -2,7 +2,11 @@
 
 ## Release files
 
-For a new installation or a manual upgrade, download **`VibeWire-<version>-windows-x64-setup.exe`** from the [public Stable release](https://github.com/Digital-Limitations/vibewire/releases/latest). Online Setup downloads the components you select. Complete, Lite, and Modular are all free. If a saved installer cannot download components after the repository move, get a fresh copy of Online Setup and run it over your existing installation.
+**Windows x64** · [Online Setup](https://github.com/Digital-Limitations/vibewire/releases/download/v1.8.0/VibeWire-1.8.0-windows-x64-setup.exe) downloads selected components. [Offline Setup](https://github.com/Digital-Limitations/vibewire/releases/download/v1.8.0/VibeWire-1.8.0-windows-x64-offline-setup.exe) includes all selectable components. Both support Complete, Lite and Modular for free.
+
+Neither installer is Windows Authenticode-signed. Compare your download with [SHA256SUMS.txt](https://github.com/Digital-Limitations/vibewire/releases/download/v1.8.0/SHA256SUMS.txt). The in-app updater verifies a separate publisher signature and the installer hash.
+
+For browser installation and pairing, see the [Companion guide](README.md#browser-companion-223).
 
 | File | Purpose |
 | --- | --- |

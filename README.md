@@ -40,12 +40,28 @@ Choose from **Dark**, **Light**, **Halloween**, and **Christmas** themes under *
 
 ![Vibe Wire 1.7.0 Setup showing the free edition and component choices](screenshots/installer-components-1.7.0.jpg)
 
-1. [Download the Windows x64 installer](https://github.com/Digital-Limitations/vibewire/releases/latest). Choose **Complete** for all features, **Lite** for Downloads, Media Converter, Library, and Player, or **Modular** to pick individual features. All three choices are free. Setup downloads the selected components. Choose the Online Setup executable listed on the latest release page. If a saved installer cannot retrieve components after the repository move, download a fresh copy.
+1. Choose [Online Setup](https://github.com/Digital-Limitations/vibewire/releases/download/v1.8.0/VibeWire-1.8.0-windows-x64-setup.exe) for a smaller download or [Offline Setup](https://github.com/Digital-Limitations/vibewire/releases/download/v1.8.0/VibeWire-1.8.0-windows-x64-offline-setup.exe) for installation without downloading components. Complete includes all features. Lite includes Downloads, Converter, Library and Player. Modular lets you choose features. All three are free.
 2. Run the installer and open Vibe Wire. The Windows package includes its .NET runtime and playback libraries. It targets Windows x64, with an installer minimum of Windows 10 build 17763.
 3. Open **Settings → Integrations** to set up tools such as **yt-dlp**, **FFmpeg**, and **FFprobe** for downloads, conversion, and other tool-assisted tasks.
 4. Open **Settings → Updates → Check for updates** for new releases. **Stable** is the default public feed.
 
 The installer currently lacks a Windows Authenticode signature. In-app updates verify signed release metadata and check the installer against it. See [release file details](RELEASING.md#release-files) for manual verification.
+
+## Browser Companion 2.2.3
+
+Send a link from the browser toolbar or a supported right-click menu. Vibe Wire can open when you send a link. Review the preset and confirm in Download Preview before downloading.
+
+1. Install Complete or select **Browser Companion** in Modular. Setup includes Downloader automatically. Lite omits Browser Companion.
+2. Install the package for your browser.
+
+   **Firefox 142 or later** — Download the [Mozilla-signed Firefox XPI](https://github.com/Digital-Limitations/vibewire/releases/download/v1.8.0/VibeWire-Companion-Firefox-Stable-2.2.3.xpi). In Firefox, open Add-ons and themes, select the gear, choose **Install Add-on From File**, and select the XPI. Mozilla signed this version for unlisted distribution. Install it from GitHub.
+
+   **Chromium** — Download the [manual Chromium ZIP](https://github.com/Digital-Limitations/vibewire/releases/download/v1.8.0/VibeWire-Companion-Chromium-Stable-2.2.3-Manual.zip), check its SHA-256, and extract it to a permanent folder. Open Extensions, enable Developer Mode yourself, select **Load unpacked**, and choose the folder containing `manifest.json`. This is a manual installation outside the Chrome Web Store. Brave and Edge were tested. Chrome, Opera, Opera GX and Vivaldi remain untested.
+3. In Vibe Wire, open **Settings → Integrations → Browser Integration**, enable it and copy the pairing code. Paste it into Companion settings, save and test the connection.
+
+If pairing fails, check that you installed matching Stable versions and open the desktop app once. To update Chromium Companion, replace the extracted files in the same folder and select **Reload**. For Firefox, install the newer signed XPI. To disconnect, revoke the pairing in Vibe Wire and remove the extension from your browser.
+
+<img src="screenshots/1.8.0/browser-companion.png" width="320" alt="Browser Companion in Brave with a link queued for review">
 
 ## Screenshots
 
