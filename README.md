@@ -40,7 +40,7 @@ Choose from **Dark**, **Light**, **Halloween**, and **Christmas** themes under *
 
 ![Vibe Wire 1.7.0 Setup showing the free edition and component choices](screenshots/installer-components-1.7.0.jpg)
 
-1. Choose [Online Setup](https://github.com/Digital-Limitations/vibewire/releases/download/v1.8.0/VibeWire-1.8.0-windows-x64-setup.exe) for a smaller download or [Offline Setup](https://github.com/Digital-Limitations/vibewire/releases/download/v1.8.0/VibeWire-1.8.0-windows-x64-offline-setup.exe) for installation without downloading components. Complete includes all features. Lite includes Downloads, Converter, Library and Player. Modular lets you choose features. All three are free.
+1. Choose [Online Setup](https://github.com/Digital-Limitations/vibewire/releases/download/v2.0.0/VibeWire-2.0.0-windows-x64-setup.exe) for a smaller download or [Offline Setup](https://github.com/Digital-Limitations/vibewire/releases/download/v2.0.0/VibeWire-2.0.0-windows-x64-offline-setup.exe) for installation without downloading components. Complete includes all features. Lite includes Downloads, Converter, Library and Player. Modular lets you choose features. All three are free.
 2. Run the installer and open Vibe Wire. The Windows package includes its .NET runtime and playback libraries. It targets Windows x64, with an installer minimum of Windows 10 build 17763.
 3. Open **Settings → Integrations** to set up tools such as **yt-dlp**, **FFmpeg**, and **FFprobe** for downloads, conversion, and other tool-assisted tasks.
 4. Open **Settings → Updates → Check for updates** for new releases. **Stable** is the default public feed.
@@ -54,9 +54,9 @@ Send a link from the browser toolbar or a supported right-click menu. Vibe Wire 
 1. Install Complete or select **Browser Companion** in Modular. Setup includes Downloader automatically. Lite omits Browser Companion.
 2. Install the package for your browser.
 
-   **Firefox 142 or later** — Download the [Mozilla-signed Firefox XPI](https://github.com/Digital-Limitations/vibewire/releases/download/v1.8.0/VibeWire-Companion-Firefox-Stable-2.2.3.xpi). In Firefox, open Add-ons and themes, select the gear, choose **Install Add-on From File**, and select the XPI. Mozilla signed this version for unlisted distribution. Install it from GitHub.
+   **Firefox 142 or later** — Download the [Mozilla-signed Firefox XPI](https://github.com/Digital-Limitations/vibewire/releases/download/v2.0.0/VibeWire-Companion-Firefox-Stable-2.2.3.xpi). In Firefox, open Add-ons and themes, select the gear, choose **Install Add-on From File**, and select the XPI. Mozilla signed this version for unlisted distribution. Install it from GitHub.
 
-   **Chromium** — Download the [manual Chromium ZIP](https://github.com/Digital-Limitations/vibewire/releases/download/v1.8.0/VibeWire-Companion-Chromium-Stable-2.2.3-Manual.zip), check its SHA-256, and extract it to a permanent folder. Open Extensions, enable Developer Mode yourself, select **Load unpacked**, and choose the folder containing `manifest.json`. This is a manual installation outside the Chrome Web Store. Brave and Edge were tested. Chrome, Opera, Opera GX and Vivaldi remain untested.
+   **Chromium** — Download the [manual Chromium ZIP](https://github.com/Digital-Limitations/vibewire/releases/download/v2.0.0/VibeWire-Companion-Chromium-Stable-2.2.3-Manual.zip), check its SHA-256, and extract it to a permanent folder. Open Extensions, enable Developer Mode yourself, select **Load unpacked**, and choose the folder containing `manifest.json`. This is a manual installation outside the Chrome Web Store. Brave and Edge were tested. Chrome, Opera, Opera GX and Vivaldi remain untested.
 3. In Vibe Wire, open **Settings → Integrations → Browser Integration**, enable it and copy the pairing code. Paste it into Companion settings, save and test the connection.
 
 If pairing fails, check that you installed matching Stable versions and open the desktop app once. To update Chromium Companion, replace the extracted files in the same folder and select **Reload**. For Firefox, install the newer signed XPI. To disconnect, revoke the pairing in Vibe Wire and remove the extension from your browser.
@@ -65,15 +65,15 @@ If pairing fails, check that you installed matching Stable versions and open the
 
 ## Screenshots
 
-Captured in **Vibe Wire 1.7.0 Complete Edition** on Windows with demonstration media. Select an image to see it at full size.
+Captured in **Vibe Wire 2.0.0 — Refined Studio (Complete Edition)** on Windows with demonstration media. Select an image to see it at full size.
 
 | Simple Mode downloader | Advanced downloads |
 | --- | --- |
-| [![Simple Mode downloader](screenshots/1.7.0/simple-mode.png)](screenshots/1.7.0/simple-mode.png) | [![Advanced downloads](screenshots/1.7.0/advanced-downloads.png)](screenshots/1.7.0/advanced-downloads.png) |
+| [![Simple Mode downloader](screenshots/2.0.0/simple-mode.png)](screenshots/2.0.0/simple-mode.png) | [![Advanced downloads](screenshots/2.0.0/advanced-downloads.png)](screenshots/2.0.0/advanced-downloads.png) |
 
 | Album browsing and the playback bar | Now Playing with the audio Analyzer and album artwork |
 | --- | --- |
-| [![Album browsing and the playback bar](screenshots/1.7.0/albums.png)](screenshots/1.7.0/albums.png) | [![Now Playing with the audio Analyzer and album artwork](screenshots/1.7.0/now-playing.png)](screenshots/1.7.0/now-playing.png) |
+| [![Album browsing and the playback bar](screenshots/2.0.0/albums.png)](screenshots/2.0.0/albums.png) | [![Now Playing with the audio Analyzer and album artwork](screenshots/2.0.0/now-playing.png)](screenshots/2.0.0/now-playing.png) |
 
 | Video playback with a local demonstration clip | Clip Editor with video preview and thumbnail timeline |
 | --- | --- |
@@ -81,11 +81,11 @@ Captured in **Vibe Wire 1.7.0 Complete Edition** on Windows with demonstration m
 
 | Media Converter | Light theme |
 | --- | --- |
-| [![Media Converter](screenshots/1.7.0/converter.png)](screenshots/1.7.0/converter.png) | [![Light theme](screenshots/1.7.0/theme-light.png)](screenshots/1.7.0/theme-light.png) |
+| [![Media Converter](screenshots/2.0.0/converter.png)](screenshots/2.0.0/converter.png) | [![Light theme](screenshots/2.0.0/theme-light.png)](screenshots/2.0.0/theme-light.png) |
 
 | Halloween theme | Christmas theme |
 | --- | --- |
-| [![Halloween theme](screenshots/1.7.0/theme-halloween.png)](screenshots/1.7.0/theme-halloween.png) | [![Christmas theme](screenshots/1.7.0/theme-christmas.png)](screenshots/1.7.0/theme-christmas.png) |
+| [![Halloween theme](screenshots/2.0.0/theme-halloween.png)](screenshots/2.0.0/theme-halloween.png) | [![Christmas theme](screenshots/2.0.0/theme-christmas.png)](screenshots/2.0.0/theme-christmas.png) |
 
 ## Development Transparency
 
